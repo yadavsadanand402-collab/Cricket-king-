@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0755bd">
+<title>Cricket King</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5fb;
+  color: #17243a;
+}
+header {
+  background: #0755bd;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+header p {
+  margin-bottom: 0;
+}
+nav {
+  display: flex;
+  background: white;
+  justify-content: space-around;
+  padding: 14px 5px;
+  box-shadow: 0 2px 5px #ddd;
+}
+nav button {
+  border: 0;
+  background: none;
+  color: #0755bd;
+  font-weight: bold;
+  font-size: 14px;
+}
+.container {
+  padding: 15px;
+}
+.heading {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+.match {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 10px #dce4f0;
+}
+.live {
+  color: #e53935;
+  font-weight: bold;
+}
+.teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0;
+}
+.team {
+  text-align: center;
+  font-weight: bold;
+}
+.flag {
+  font-size: 32px;
+}
+.score {
+  font-size: 22px;
+  font-weight: bold;
+}
+.status {
+  background: #eaf2ff;
+  padding: 12px;
+  border-radius: 8px;
+  color: #0755bd;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🏏 CRICKET KING</h1>
+  <p>Live Cricket Scores & Updates</p>
+</header>
+
+<nav>
+  <button onclick="showSection('live')">LIVE</button>
+  <button onclick="showSection('upcoming')">UPCOMING</button>
+  <button onclick="showSection('results')">RESULTS</button>
+</nav>
+
+<div class="container">
+
+<div id="live">
+  <div class="heading">🔴 Live Matches</div>
+
+  <div class="match">
+    <span class="live">● LIVE MATCH</span>
+    <div class="teams">
+      <div class="team">
+        <div class="flag">🇮🇳</div>
+        INDIA
+        <div class="score">156/3</div>
+      </div>
+      <div>VS</div>
+      <div class="team">
+        <div class="flag">🇦🇺</div>
+        AUSTRALIA
+        <div class="score">Yet to bat</div>
+      </div>
+    </div>
+    <div class="status">
+      Demo Score - Live API connection pending
+    </div>
+  </div>
+</div>
+
+<div id="upcoming" style="display:none">
+  <div class="heading">📅 Upcoming Matches</div>
+  <div class="match">
+    <h3>🏏 India vs Australia</h3>
+    <p>Match schedule will appear here.</p>
+  </div>
+</div>
+
+<div id="results" style="display:none">
+  <div class="heading">🏆 Match Results</div>
+  <div class="match">
+    <p>Recent match results will appear here.</p>
+  </div>
+</div>
+
+</div>
+
+<footer>
+  <p>🏏 Cricket King</p>
+  <p>Made for Cricket Fans ❤️</p>
+  <p>UAE | AED</p>
+</footer>
+
+<script>
+function showSection(section) {
+  document.getElementById('live').style.display = 'none';
+  document.getElementById('upcoming').style.display = 'none';
+  document.getElementById('results').style.display = 'none';
+
+  document.getElementById(section).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
